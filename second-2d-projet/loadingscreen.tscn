@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://upf4ogfbqsj8"]
+
+[ext_resource type="Script" uid="uid://b8c3qtyiqnc8j" path="res://progress_bar.gd" id="1_swxse"]
+
+[node name="loadingscreen" type="CanvasLayer" unique_id=80731019]
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1775306257]
+offset_right = 1922.0
+offset_bottom = 1080.0
+script = ExtResource("1_swxse")

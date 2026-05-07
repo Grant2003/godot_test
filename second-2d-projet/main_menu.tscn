@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://tsodgyome0gj"]
+
+[ext_resource type="Script" uid="uid://bhw6tdcrxga5r" path="res://main_menu.gd" id="1_06t4h"]
+
+[sub_resource type="FontVariation" id="FontVariation_rhts7"]
+
+[node name="Main menu" type="CanvasLayer" unique_id=1237688872]
+script = ExtResource("1_06t4h")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1466727661]
+offset_right = 1922.0
+offset_bottom = 1082.0
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="ColorRect" unique_id=1659577828]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1781.0
+offset_top = -984.0
+offset_right = -1504.0
+offset_bottom = -897.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = SubResource("FontVariation_rhts7")
+theme_override_font_sizes/font_size = 30
+text = "Generic platformer
+"
+
+[node name="start_btn" type="Button" parent="ColorRect" unique_id=411887079]
+layout_mode = 0
+offset_left = 151.0
+offset_top = 246.0
+offset_right = 325.0
+offset_bottom = 296.0
+text = "Start
+"
+
+[node name="quit_btn" type="Button" parent="ColorRect" unique_id=1698625225]
+layout_mode = 0
+offset_left = 153.0
+offset_top = 310.0
+offset_right = 327.0
+offset_bottom = 360.0
+text = "Quit
+"
+
+[node name="murder_btn" type="Button" parent="ColorRect" unique_id=787441545]
+layout_mode = 0
+offset_left = 155.0
+offset_top = 374.0
+offset_right = 329.0
+offset_bottom = 424.0
+text = "Murder pc"
+
+[node name="load_game" type="Button" parent="ColorRect" unique_id=664104637]
+layout_mode = 0
+offset_left = 157.0
+offset_top = 435.0
+offset_right = 331.0
+offset_bottom = 485.0
+text = "Load Game"
+
+[connection signal="pressed" from="ColorRect/start_btn" to="." method="_on_start_btn_pressed"]
+[connection signal="pressed" from="ColorRect/quit_btn" to="." method="_on_quit_btn_pressed"]
+[connection signal="pressed" from="ColorRect/murder_btn" to="." method="_on_murder_btn_pressed"]
+[connection signal="pressed" from="ColorRect/load_game" to="." method="_on_load_game_pressed"]

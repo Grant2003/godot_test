@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://be88exv1msr4a"]
+
+[ext_resource type="Script" uid="uid://dnjiahih401vm" path="res://fade.gd" id="1_bg7ga"]
+
+[node name="fade" type="CanvasLayer" unique_id=1627370804]
+script = ExtResource("1_bg7ga")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=188317319]
+offset_right = 1922.0
+offset_bottom = 1082.0
+color = Color(0, 0, 0, 1)

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://tk5mu6s08oj"]
+
+[ext_resource type="Script" uid="uid://w2e860i44ml8" path="res://hud.gd" id="1_efote"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1321455775]
+script = ExtResource("1_efote")
+
+[node name="LP" type="Label" parent="." unique_id=1924606944]
+texture_filter = 1
+anchors_preset = -1
+anchor_right = 0.059000004
+anchor_bottom = 0.042000003
+offset_left = 37.0
+offset_top = 13.0
+offset_right = -36.280006
+offset_bottom = -9.360004
+theme_override_font_sizes/font_size = 30
+text = "10"

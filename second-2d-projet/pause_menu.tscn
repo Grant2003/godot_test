@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dc6sklermm6v2"]
+
+[ext_resource type="Script" uid="uid://balbyulyuatkj" path="res://pause_menu.gd" id="1_hdmo1"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hdmo1"]
+bg_color = Color(0.24705882, 0.25882354, 0.24313726, 0.56078434)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nwcfo"]
+bg_color = Color(6.2125607, 6.347043, 6.29325, 1)
+border_color = Color(4.428029e-06, 0.9201284, 0.8613374, 1)
+
+[node name="pause_menu" type="CanvasLayer" unique_id=364776546]
+process_mode = 3
+visible = false
+script = ExtResource("1_hdmo1")
+
+[node name="pause_text" type="Label" parent="." unique_id=98880241]
+offset_right = 1920.0
+offset_bottom = 1084.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_hdmo1")
+theme_override_styles/focus = SubResource("StyleBoxFlat_nwcfo")
+text = "Pause
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="save_button" type="Button" parent="." unique_id=1913880895]
+process_mode = 3
+offset_left = 904.0
+offset_top = 547.0
+offset_right = 1021.0
+offset_bottom = 580.0
+text = "save"
+
+[connection signal="pressed" from="save_button" to="." method="_on_save_button_pressed"]

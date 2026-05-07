@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://yeyq5psfu8ql"
+path="res://.godot/imported/C Falcon - Swoop.wav-59e1531fde4228994d4f2aa20e9318d2.sample"
+
+[deps]
+
+source_file="res://assets/sounds/C Falcon - Swoop.wav"
+dest_files=["res://.godot/imported/C Falcon - Swoop.wav-59e1531fde4228994d4f2aa20e9318d2.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

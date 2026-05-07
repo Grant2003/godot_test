@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://b0l0nik03qgw6"]
+
+[ext_resource type="Script" uid="uid://cmdxx43nk3gna" path="res://death.gd" id="1_qemge"]
+
+[node name="death" type="CanvasLayer" unique_id=1627370804]
+script = ExtResource("1_qemge")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=188317319]
+offset_right = 1922.0
+offset_bottom = 1082.0
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1657191419]
+offset_right = 1921.0
+offset_bottom = 1075.0
+theme_override_colors/font_color = Color(0.795846, 0.16238591, 0.15130287, 1)
+theme_override_font_sizes/font_size = 30
+text = "YOU DIED HAHAHAHAH"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Quit_btn" type="Button" parent="Label" unique_id=780971660]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -36.5
+offset_top = 106.5
+offset_right = 36.5
+offset_bottom = 142.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Quit ( L )
+"
+
+[node name="Restart_btn" type="Button" parent="Label" unique_id=1983017123]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = 65.5
+offset_right = 32.0
+offset_bottom = 101.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Restart"
+
+[node name="Save_btn" type="Button" parent="Label" unique_id=837207373]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.5
+offset_top = 149.0
+offset_right = 31.5
+offset_bottom = 185.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Save Game"
+
+[connection signal="pressed" from="Label/Quit_btn" to="." method="_on_quit_btn_pressed"]
+[connection signal="pressed" from="Label/Restart_btn" to="." method="_on_restart_btn_pressed"]
+[connection signal="pressed" from="Label/Save_btn" to="." method="_on_save_btn_pressed"]

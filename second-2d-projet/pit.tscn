@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://tffj6vq3cggs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5bk73"]
+size = Vector2(436, 36)
+
+[node name="pit" type="Area2D" unique_id=1200378550 groups=["pit"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=781368962 groups=["pit"]]
+position = Vector2(208, 8)
+shape = SubResource("RectangleShape2D_5bk73")

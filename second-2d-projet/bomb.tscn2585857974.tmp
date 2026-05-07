@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://bdsqskdkl7nc0"]
+
+[ext_resource type="Shader" uid="uid://b8c8uld4pegdm" path="res://flicker.gdshader" id="1_4fn8o"]
+[ext_resource type="Script" uid="uid://ctcm8ewxmsa6q" path="res://bomb.gd" id="1_nfxiy"]
+[ext_resource type="Texture2D" uid="uid://brrdmdn813l2n" path="res://assets/bomb/bomb.png" id="3_nfxiy"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6w74q"]
+shader = ExtResource("1_4fn8o")
+shader_parameter/color = Color(0.8, 1, 1, 1)
+shader_parameter/amount = 0.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nfxiy"]
+atlas = ExtResource("3_nfxiy")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6w74q"]
+atlas = ExtResource("3_nfxiy")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bwkwj"]
+atlas = ExtResource("3_nfxiy")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fy0rd"]
+atlas = ExtResource("3_nfxiy")
+region = Rect2(48, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_apr5j"]
+atlas = ExtResource("3_nfxiy")
+region = Rect2(0, 48, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bwkwj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nfxiy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6w74q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bwkwj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fy0rd")
+}],
+"loop": true,
+"name": &"emote",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_apr5j")
+}],
+"loop": true,
+"name": &"regular",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_fy0rd"]
+radius = 11.045361
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_apr5j"]
+size = Vector2(144.5, 148.09375)
+
+[node name="bomb" type="CharacterBody2D" unique_id=84557741]
+script = ExtResource("1_nfxiy")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=922216441]
+texture_filter = 1
+material = SubResource("ShaderMaterial_6w74q")
+position = Vector2(1.0000076, -1.0000076)
+scale = Vector2(-5.5805664, 5.2339644)
+sprite_frames = SubResource("SpriteFrames_bwkwj")
+animation = &"regular"
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1651386532 groups=["damaging", "hurtbox"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1151984267]
+position = Vector2(1, -1)
+shape = SubResource("CircleShape2D_fy0rd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=81556649]
+position = Vector2(8, -6)
+shape = SubResource("RectangleShape2D_apr5j")

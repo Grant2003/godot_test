@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cd34m540rwp1o"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_yjt17"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_yc5i5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yc5i5"]
+size = Vector2(40.25, 68.75)
+
+[node name="damaging" type="StaticBody2D" unique_id=250029620]
+material = SubResource("CanvasItemMaterial_yjt17")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1746876898]
+material = SubResource("CanvasItemMaterial_yc5i5")
+position = Vector2(440.875, 380.625)
+shape = SubResource("RectangleShape2D_yc5i5")
+debug_color = Color(0.8681241, 0.29260266, 0.5026547, 0.41960785)
