@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cbqqufredixrq"]
+
+[ext_resource type="Script" uid="uid://kewa354q3cnn" path="res://slide_generic.gd" id="1_g0871"]
+
+[node name="slide_5" type="CanvasLayer" unique_id=1863599146]
+script = ExtResource("1_g0871")
+
+[node name="titre" type="Label" parent="." unique_id=2002500954]
+offset_left = 158.0
+offset_top = 242.0
+offset_right = 997.0
+offset_bottom = 338.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 70
+text = "À ce stade:"
+metadata/_edit_use_anchors_ = true

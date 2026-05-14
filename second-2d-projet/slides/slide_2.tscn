@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://csspq70ibh4me"]
+
+[ext_resource type="Script" uid="uid://kewa354q3cnn" path="res://slide_generic.gd" id="1_nq3j0"]
+[ext_resource type="Texture2D" uid="uid://brmy1bt8pwaww" path="res://assets/slides/godot-foundation-logo-light.svg" id="2_o2dh7"]
+
+[node name="slide_2" type="CanvasLayer" unique_id=1863599146]
+script = ExtResource("1_nq3j0")
+
+[node name="background" type="ColorRect" parent="." unique_id=686011269]
+offset_right = 1920.0
+offset_bottom = 1080.0
+
+[node name="TextureRect" type="TextureRect" parent="background" unique_id=1656704466]
+layout_mode = 0
+offset_left = 846.0
+offset_top = 582.00006
+offset_right = 1915.7363
+offset_bottom = 1297.6155
+scale = Vector2(0.9198529, 0.9278726)
+texture = ExtResource("2_o2dh7")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="Label2" type="Label" parent="." unique_id=1579261263]
+offset_left = 10.0
+offset_top = 360.0
+offset_right = 727.0
+offset_bottom = 432.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Version 1.0 sortie en 2014"
+
+[node name="Label3" type="Label" parent="." unique_id=1116292924]
+offset_left = 14.0
+offset_top = 523.0
+offset_right = 731.0
+offset_bottom = 595.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Maintenant géré par la Godot Foundation"
+
+[node name="Label4" type="Label" parent="." unique_id=2009981770]
+offset_left = 12.0
+offset_top = 689.0
+offset_right = 729.0
+offset_bottom = 761.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Performant et de petite taille"
+
+[node name="Label1" type="Label" parent="." unique_id=1239651752]
+offset_left = 8.0
+offset_top = 221.0
+offset_right = 725.0
+offset_bottom = 293.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Gratuit et open-source!"
+
+[node name="Label5" type="Label" parent="." unique_id=1886615281]
+offset_left = 14.0
+offset_top = 822.0
+offset_right = 744.0
+offset_bottom = 894.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Flexible et polyvalent"
+
+[node name="titre" type="Label" parent="." unique_id=2002500954]
+offset_left = 519.0
+offset_top = 68.0
+offset_right = 1358.0
+offset_bottom = 164.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 70
+text = "Godot en quelque lignes:"
+metadata/_edit_use_anchors_ = true

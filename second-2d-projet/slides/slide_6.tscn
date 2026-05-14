@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://bb5su471ljngu"]
+
+[ext_resource type="Script" uid="uid://kewa354q3cnn" path="res://slide_generic.gd" id="1_vjfwg"]
+[ext_resource type="Texture2D" uid="uid://dcuw46i2cwpau" path="res://assets/slides/animationPlayer.png" id="2_yt71b"]
+
+[node name="slide_5" type="CanvasLayer" unique_id=1863599146]
+script = ExtResource("1_vjfwg")
+
+[node name="background" type="ColorRect" parent="." unique_id=686011269]
+offset_right = 1920.0
+offset_bottom = 1080.0
+
+[node name="Label2" type="Label" parent="." unique_id=1579261263]
+offset_left = 19.0
+offset_top = 296.0
+offset_right = 1221.0
+offset_bottom = 443.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Gestion des animations grace à AnimatedSprite2D"
+
+[node name="Label3" type="Label" parent="." unique_id=1116292924]
+offset_left = 23.0
+offset_top = 770.0
+offset_right = 740.0
+offset_bottom = 842.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+
+[node name="Label1" type="Label" parent="." unique_id=1239651752]
+offset_left = 26.0
+offset_top = 217.0
+offset_right = 814.0
+offset_bottom = 289.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Plus grande partie: Animations!"
+
+[node name="titre" type="Label" parent="." unique_id=2002500954]
+offset_left = 519.0
+offset_top = 68.0
+offset_right = 1358.0
+offset_bottom = 164.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 70
+text = "Partie 1: Le personnage"
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1915044166]
+offset_left = 126.0
+offset_top = 429.0
+offset_right = 1772.0
+offset_bottom = 1020.0
+texture = ExtResource("2_yt71b")

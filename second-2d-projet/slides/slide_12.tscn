@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://bf10wigy5cvuv"]
+
+[ext_resource type="Texture2D" uid="uid://brbq4oje0sgo8" path="res://assets/slides/user.png" id="2_e8kqk"]
+
+[node name="slide_5" type="CanvasLayer" unique_id=1863599146]
+
+[node name="background2" type="ColorRect" parent="." unique_id=443838344]
+offset_right = 1920.0
+offset_bottom = 1080.0
+
+[node name="titre2" type="Label" parent="." unique_id=709650254]
+offset_left = 169.0
+offset_top = 68.0
+offset_right = 1666.0
+offset_bottom = 164.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 70
+text = "Partie 4: l'interface utilisateur et sauvegarde"
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=691606521]
+offset_left = 1326.0
+offset_top = 368.0
+offset_right = 1930.0
+offset_bottom = 809.0
+texture = ExtResource("2_e8kqk")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="Label6" type="Label" parent="." unique_id=855486581]
+offset_left = 15.0
+offset_top = 303.0
+offset_right = 1218.0
+offset_bottom = 375.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Utilisation de canvas 2d, de label et de bouttons"
+
+[node name="Label7" type="Label" parent="." unique_id=1362531841]
+offset_left = 21.0
+offset_top = 434.0
+offset_right = 1005.0
+offset_bottom = 506.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Signal.emit pour envoyer un signal à main"
+
+[node name="Label8" type="Label" parent="." unique_id=1191521008]
+offset_left = 27.0
+offset_top = 551.0
+offset_right = 1011.0
+offset_bottom = 623.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "sauvegarde en json"
+
+[node name="Label9" type="Label" parent="." unique_id=394664274]
+offset_left = 33.0
+offset_top = 668.0
+offset_right = 1017.0
+offset_bottom = 740.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Menu de pause en arrêtant le process"

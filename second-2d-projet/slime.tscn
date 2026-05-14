@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://c000l3vfcqwwg" path="res://slime.gd" id="1_uiaus"]
 [ext_resource type="Shader" uid="uid://b8c8uld4pegdm" path="res://flicker.gdshader" id="2_4l1t8"]
 [ext_resource type="Texture2D" uid="uid://dt6j6kfxsv4kx" path="res://assets/Platformer Slimes v1.3/Blue Slime Spritesheet.png" id="2_5jc4t"]
+[ext_resource type="Texture2D" uid="uid://mcya43bv7vsg" path="res://assets/slides/slime-complet.png" id="4_ppcr1"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ppcr1"]
 shader = ExtResource("2_4l1t8")
@@ -225,6 +226,15 @@ max_value = 5.0
 step = 1.0
 fill_mode = 1
 show_percentage = false
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1008878530]
+offset_left = 11.0
+offset_top = -110.0
+offset_right = 173.0
+offset_bottom = -11.963097
+texture = ExtResource("4_ppcr1")
+expand_mode = 5
+stretch_mode = 4
 
 [connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

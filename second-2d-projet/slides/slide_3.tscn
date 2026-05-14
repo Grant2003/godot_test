@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://c60lapaav57dq"]
+
+[ext_resource type="Script" uid="uid://kewa354q3cnn" path="res://slide_generic.gd" id="1_mr6sw"]
+[ext_resource type="Texture2D" uid="uid://dkrfledo0o2tw" path="res://assets/slides/arrow.png" id="3_jyvsw"]
+[ext_resource type="Texture2D" uid="uid://bw0agd1f7ujgf" path="res://node_images/playerwithoutcam.png" id="4_btbin"]
+[ext_resource type="Texture2D" uid="uid://dvin7cu0m5yg2" path="res://assets/slides/signal.png" id="4_fw4rr"]
+
+[node name="slide_3" type="CanvasLayer" unique_id=1863599146]
+script = ExtResource("1_mr6sw")
+
+[node name="Label1" type="Label" parent="." unique_id=1239651752]
+offset_left = 20.0
+offset_top = 203.0
+offset_right = 737.0
+offset_bottom = 275.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 52
+text = "système de Nodes et de Scènes"
+
+[node name="titre" type="Label" parent="." unique_id=2002500954]
+offset_left = 518.0
+offset_top = 68.0
+offset_right = 1357.0
+offset_bottom = 164.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 70
+text = "Structure de base"
+
+[node name="arrow" type="TextureRect" parent="." unique_id=30846589]
+offset_left = 1417.0
+offset_top = 505.00012
+offset_right = 1810.8412
+offset_bottom = 705.1028
+rotation = 2.7314022
+texture = ExtResource("3_jyvsw")
+
+[node name="arrow" type="TextureRect" parent="arrow" unique_id=1649441086]
+layout_mode = 0
+offset_left = 285.78638
+offset_top = -308.63568
+offset_right = 679.62744
+offset_bottom = -108.53308
+rotation = 1.05583
+texture = ExtResource("3_jyvsw")
+
+[node name="signal" type="TextureRect" parent="." unique_id=996003589]
+offset_left = 1353.0
+offset_top = 716.0
+offset_right = 1800.0
+offset_bottom = 928.0
+texture = ExtResource("4_fw4rr")
+
+[node name="Label2" type="Label" parent="." unique_id=394752928]
+offset_left = 7.0
+offset_top = 385.0
+offset_right = 792.0
+offset_bottom = 532.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 52
+text = "système de Signaux 
+"
+
+[node name="Label3" type="Label" parent="." unique_id=939115279]
+offset_left = 14.0
+offset_top = 550.0
+offset_right = 799.0
+offset_bottom = 697.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 52
+text = "Langage: Gdscript similaire à python
+"
+
+[node name="player" type="TextureRect" parent="." unique_id=518161398]
+offset_left = 1361.0
+offset_top = 266.0
+offset_right = 1808.0
+offset_bottom = 581.0
+texture = ExtResource("4_btbin")

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dx8xyeuwji731"]
+
+[ext_resource type="Script" uid="uid://kewa354q3cnn" path="res://slide_generic.gd" id="1_g0871"]
+[ext_resource type="Texture2D" uid="uid://ckda1si4ugvvk" path="res://assets/slides/tile_map.png" id="2_ut4i8"]
+
+[node name="slide_5" type="CanvasLayer" unique_id=1863599146]
+script = ExtResource("1_g0871")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=422730025]
+offset_right = 1933.0
+offset_bottom = 1110.0
+texture = ExtResource("2_ut4i8")

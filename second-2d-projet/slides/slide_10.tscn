@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://b43ob57um8yco"]
+
+[ext_resource type="Script" uid="uid://kewa354q3cnn" path="res://slide_generic.gd" id="1_xta2c"]
+[ext_resource type="Texture2D" uid="uid://dxs2e8e7lyodo" path="res://assets/slides/detective.jpg" id="2_v4h51"]
+
+[node name="slide_5" type="CanvasLayer" unique_id=1863599146]
+script = ExtResource("1_xta2c")
+
+[node name="background2" type="ColorRect" parent="." unique_id=362149092]
+offset_right = 1920.0
+offset_bottom = 1080.0
+
+[node name="Label4" type="Label" parent="." unique_id=1126194248]
+offset_left = 26.0
+offset_top = 814.0
+offset_right = 1228.0
+offset_bottom = 961.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Ambiance tamisé grace à DirectionnalLight2d"
+
+[node name="Label5" type="Label" parent="." unique_id=1824695630]
+offset_left = 26.0
+offset_top = 368.0
+offset_right = 762.0
+offset_bottom = 440.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Lumière grace à PointLight2d"
+
+[node name="Label6" type="Label" parent="." unique_id=479637355]
+offset_left = 26.0
+offset_top = 217.0
+offset_right = 814.0
+offset_bottom = 289.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Fond d'écran animé grace à parallax 2d"
+
+[node name="titre2" type="Label" parent="." unique_id=1532934969]
+offset_left = 232.0
+offset_top = 65.0
+offset_right = 1071.0
+offset_bottom = 161.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 70
+text = "Partie 3: Les détails"
+metadata/_edit_use_anchors_ = true
+
+[node name="Label3" type="Label" parent="." unique_id=1711476551]
+offset_left = 30.0
+offset_top = 934.0
+offset_right = 1202.0
+offset_bottom = 1006.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Changement de niveaux grace à un Node main"
+
+[node name="Label7" type="Label" parent="." unique_id=1778860926]
+offset_left = 27.0
+offset_top = 673.0
+offset_right = 1199.0
+offset_bottom = 745.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Life bar et vie persistante"
+
+[node name="Label8" type="Label" parent="." unique_id=1321528806]
+offset_left = 28.0
+offset_top = 518.0
+offset_right = 764.0
+offset_bottom = 590.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Plateforme intéractives"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1201802197]
+offset_left = 1070.0
+offset_top = 35.0
+offset_right = 1907.0
+offset_bottom = 807.0
+texture = ExtResource("2_v4h51")
+flip_h = true

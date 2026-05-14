@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://b0ftp6e4nwh4t"]
+
+[ext_resource type="Script" uid="uid://kewa354q3cnn" path="res://slide_generic.gd" id="1_g0871"]
+[ext_resource type="Texture2D" uid="uid://b5q2lpwjrxl2c" path="res://assets/slides/stickman-fight.webp" id="2_ut4i8"]
+
+[node name="slide_5" type="CanvasLayer" unique_id=1863599146]
+script = ExtResource("1_g0871")
+
+[node name="background2" type="ColorRect" parent="." unique_id=818811687]
+offset_right = 1920.0
+offset_bottom = 1080.0
+
+[node name="TextureRect" type="TextureRect" parent="background2" unique_id=242262861]
+layout_mode = 0
+offset_left = 519.0
+offset_top = 308.0
+offset_right = 1509.0
+offset_bottom = 1056.0
+texture = ExtResource("2_ut4i8")
+
+[node name="background2" type="ColorRect" parent="background2" unique_id=1057960768]
+layout_mode = 0
+offset_left = 1901.4297
+offset_top = -118.93284
+offset_right = 2575.2925
+offset_bottom = 1465.721
+rotation = 0.48565954
+color = Color(0, 0, 0, 1)
+
+[node name="Label4" type="Label" parent="." unique_id=1463324260]
+offset_left = 24.0
+offset_top = 296.0
+offset_right = 1226.0
+offset_bottom = 443.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Un premier ennemie"
+
+[node name="Label5" type="Label" parent="." unique_id=644364363]
+offset_left = 23.0
+offset_top = 770.0
+offset_right = 740.0
+offset_bottom = 842.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+
+[node name="Label6" type="Label" parent="." unique_id=1456762532]
+offset_left = 26.0
+offset_top = 217.0
+offset_right = 814.0
+offset_bottom = 289.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Creation d'un niveau avec des textures"
+
+[node name="titre2" type="Label" parent="." unique_id=1259545730]
+offset_left = 519.0
+offset_top = 68.0
+offset_right = 1358.0
+offset_bottom = 164.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 70
+text = "Partie 2: Début de gameplay"

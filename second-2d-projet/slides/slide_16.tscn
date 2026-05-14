@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://dqnn44i3yrm83"]
+
+[ext_resource type="Script" uid="uid://kewa354q3cnn" path="res://slide_generic.gd" id="1_dpj48"]
+[ext_resource type="Texture2D" uid="uid://bgtjlbr85vnmt" path="res://assets/slides/istyeah.jpg" id="2_dpj48"]
+
+[node name="slide_5" type="CanvasLayer" unique_id=1863599146]
+script = ExtResource("1_dpj48")
+
+[node name="background2" type="ColorRect" parent="." unique_id=819956501]
+offset_right = 1920.0
+offset_bottom = 1080.0
+
+[node name="titre2" type="Label" parent="." unique_id=1580291742]
+offset_left = 349.0
+offset_top = 48.0
+offset_right = 1846.0
+offset_bottom = 144.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 70
+text = "Conclusion et recommendations"
+metadata/_edit_use_anchors_ = true
+
+[node name="Label6" type="Label" parent="." unique_id=269712397]
+offset_left = 20.0
+offset_top = 210.0
+offset_right = 1223.0
+offset_bottom = 282.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Excellent moteur 2D"
+
+[node name="Label7" type="Label" parent="." unique_id=373956604]
+offset_left = 21.0
+offset_top = 359.0
+offset_right = 1005.0
+offset_bottom = 431.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Excellent pour indés / petites équipes
+"
+
+[node name="Label8" type="Label" parent="." unique_id=1906256768]
+offset_left = 19.0
+offset_top = 475.0
+offset_right = 1003.0
+offset_bottom = 622.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Excellent pour le prototypage
+"
+
+[node name="TextureRect" type="TextureRect" parent="Label8" unique_id=714664291]
+layout_mode = 0
+offset_left = 1067.0
+offset_top = -320.0
+offset_right = 1867.0
+offset_bottom = 495.0
+texture = ExtResource("2_dpj48")
+
+[node name="Label9" type="Label" parent="." unique_id=1705317933]
+offset_left = 23.0
+offset_top = 593.0
+offset_right = 1128.0
+offset_bottom = 740.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Moins adapté à de gros projets
+de style openworld ou vitrine technologique"
+
+[node name="Label10" type="Label" parent="." unique_id=131864963]
+offset_left = 33.0
+offset_top = 776.0
+offset_right = 1038.0
+offset_bottom = 923.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Inadapté pour des jeux multiplateforme
+"

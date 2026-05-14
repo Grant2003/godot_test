@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b0l0nik03qgw6"]
 
-[ext_resource type="Script" uid="uid://cmdxx43nk3gna" path="res://death.gd" id="1_qemge"]
+[ext_resource type="Script" uid="uid://cmdxx43nk3gna" path="res://ui/death.gd" id="1_qemge"]
 
 [node name="death" type="CanvasLayer" unique_id=1627370804]
 script = ExtResource("1_qemge")

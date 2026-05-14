@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://ckb5iigvwxxbm"]
+
+[ext_resource type="Script" uid="uid://kewa354q3cnn" path="res://slide_generic.gd" id="1_foktd"]
+
+[node name="slide_5" type="CanvasLayer" unique_id=1863599146]
+script = ExtResource("1_foktd")
+
+[node name="titre2" type="Label" parent="." unique_id=1594636994]
+offset_left = 557.0
+offset_top = 252.0
+offset_right = 1396.0
+offset_bottom = 348.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 70
+text = "Démo de sauvegarde!"
+metadata/_edit_use_anchors_ = true

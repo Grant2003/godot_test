@@ -1,0 +1,108 @@
+[gd_scene format=3 uid="uid://du5drr78dghed"]
+
+[ext_resource type="Script" uid="uid://kewa354q3cnn" path="res://slide_generic.gd" id="1_f1e0y"]
+[ext_resource type="Texture2D" uid="uid://cxeh62jigxir1" path="res://assets/slides/thinking.webp" id="2_bs1fj"]
+
+[node name="slide_5" type="CanvasLayer" unique_id=1863599146]
+script = ExtResource("1_f1e0y")
+
+[node name="background2" type="ColorRect" parent="." unique_id=819956501]
+offset_right = 1920.0
+offset_bottom = 1080.0
+
+[node name="titre2" type="Label" parent="." unique_id=1580291742]
+offset_left = 169.0
+offset_top = 68.0
+offset_right = 1666.0
+offset_bottom = 164.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 70
+text = "Observations:"
+metadata/_edit_use_anchors_ = true
+
+[node name="Label6" type="Label" parent="." unique_id=269712397]
+offset_left = 20.0
+offset_top = 210.0
+offset_right = 1223.0
+offset_bottom = 282.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Forces:"
+
+[node name="Label7" type="Label" parent="." unique_id=373956604]
+offset_left = 21.0
+offset_top = 286.0
+offset_right = 1005.0
+offset_bottom = 358.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Système de Nodes, scenes et signaux"
+
+[node name="Label8" type="Label" parent="." unique_id=1906256768]
+offset_left = 19.0
+offset_top = 356.0
+offset_right = 1003.0
+offset_bottom = 428.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Gdscript!
+"
+
+[node name="Label9" type="Label" parent="." unique_id=1705317933]
+offset_left = 20.0
+offset_top = 422.0
+offset_right = 1004.0
+offset_bottom = 494.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Interface et efficacité
+"
+
+[node name="Label6" type="Label" parent="Label9" unique_id=388641026]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 161.0
+offset_right = 1205.0
+offset_bottom = 233.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Faiblesses:"
+
+[node name="Label7" type="Label" parent="Label9" unique_id=1475230476]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 237.0
+offset_right = 987.0
+offset_bottom = 309.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "IDE moyen"
+
+[node name="Label8" type="Label" parent="Label9" unique_id=208885137]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 307.0
+offset_right = 985.0
+offset_bottom = 454.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Très facile de se désorganiser
+"
+
+[node name="Label9" type="Label" parent="Label9" unique_id=107319703]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 373.0
+offset_right = 986.0
+offset_bottom = 520.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Instabilité
+"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=348515688]
+offset_left = 1095.0
+offset_top = 132.0
+offset_right = 1895.0
+offset_bottom = 932.0
+texture = ExtResource("2_bs1fj")

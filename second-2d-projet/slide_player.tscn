@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://crgsnsvvhijud"]
+
+[ext_resource type="Script" uid="uid://dqiientjo1650" path="res://slide_player.gd" id="1_7cneh"]
+[ext_resource type="PackedScene" uid="uid://cr4a3jp2yivet" path="res://slides/slide_1.tscn" id="2_rb1va"]
+[ext_resource type="PackedScene" uid="uid://csspq70ibh4me" path="res://slides/slide_2.tscn" id="3_rb1va"]
+[ext_resource type="PackedScene" uid="uid://c60lapaav57dq" path="res://slides/slide_3.tscn" id="4_d4xhd"]
+[ext_resource type="PackedScene" uid="uid://bc3l0nb6qyqj5" path="res://slides/slide_4.tscn" id="6_vtenf"]
+[ext_resource type="PackedScene" uid="uid://bb5su471ljngu" path="res://slides/slide_6.tscn" id="7_j7t7r"]
+[ext_resource type="PackedScene" uid="uid://dhw4dt4514r1q" path="res://slides/slide_5.tscn" id="7_vtenf"]
+[ext_resource type="PackedScene" uid="uid://cbqqufredixrq" path="res://slides/slide_7.tscn" id="8_ql8gi"]
+[ext_resource type="PackedScene" uid="uid://b0ftp6e4nwh4t" path="res://slides/slide_8.tscn" id="9_ql8gi"]
+[ext_resource type="PackedScene" uid="uid://b43ob57um8yco" path="res://slides/slide_10.tscn" id="10_cxenu"]
+[ext_resource type="PackedScene" uid="uid://dx8xyeuwji731" path="res://slides/slide_9.tscn" id="10_v4pwt"]
+[ext_resource type="PackedScene" uid="uid://xdm6bqyvdqnu" path="res://slides/slide_11.tscn" id="11_tf63u"]
+[ext_resource type="PackedScene" uid="uid://bf10wigy5cvuv" path="res://slides/slide_12.tscn" id="12_ys4p4"]
+[ext_resource type="PackedScene" uid="uid://ckb5iigvwxxbm" path="res://slides/slide_13.tscn" id="13_ml7ao"]
+[ext_resource type="PackedScene" uid="uid://du5drr78dghed" path="res://slides/slide_14.tscn" id="14_tsub1"]
+[ext_resource type="PackedScene" uid="uid://h5wapcyj0v18" path="res://slides/slide_15.tscn" id="15_v4pwt"]
+[ext_resource type="PackedScene" uid="uid://dqnn44i3yrm83" path="res://slides/slide_16.tscn" id="16_xou6q"]
+
+[node name="slide_player" type="CanvasLayer" unique_id=1833045451]
+script = ExtResource("1_7cneh")
+
+[node name="slide_1" parent="." unique_id=1863599146 instance=ExtResource("2_rb1va")]
+visible = false
+
+[node name="slide_3" parent="." unique_id=1471482843 instance=ExtResource("4_d4xhd")]
+visible = false
+
+[node name="slide_2" parent="." unique_id=468622951 instance=ExtResource("3_rb1va")]
+visible = false
+
+[node name="slide_4" parent="." unique_id=1944461647 instance=ExtResource("6_vtenf")]
+visible = false
+
+[node name="slide_5" parent="." unique_id=1541900820 instance=ExtResource("7_vtenf")]
+visible = false
+
+[node name="slide_6" parent="." unique_id=254166033 instance=ExtResource("7_j7t7r")]
+visible = false
+
+[node name="slide_7" parent="." unique_id=66214330 instance=ExtResource("8_ql8gi")]
+visible = false
+
+[node name="slide_8" parent="." unique_id=2050878900 instance=ExtResource("9_ql8gi")]
+visible = false
+
+[node name="slide_9" parent="." unique_id=1156761209 instance=ExtResource("10_v4pwt")]
+
+[node name="slide_10" parent="." unique_id=770303054 instance=ExtResource("10_cxenu")]
+visible = false
+
+[node name="slide_11" parent="." unique_id=231826452 instance=ExtResource("11_tf63u")]
+visible = false
+
+[node name="slide_12" parent="." unique_id=1275578010 instance=ExtResource("12_ys4p4")]
+visible = false
+
+[node name="slide_13" parent="." unique_id=1642306931 instance=ExtResource("13_ml7ao")]
+visible = false
+
+[node name="slide_14" parent="." unique_id=302541061 instance=ExtResource("14_tsub1")]
+visible = false
+
+[node name="slide_15" parent="." unique_id=1955647004 instance=ExtResource("15_v4pwt")]
+visible = false
+
+[node name="slide_16" parent="." unique_id=353526366 instance=ExtResource("16_xou6q")]
+visible = false

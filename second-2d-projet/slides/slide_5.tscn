@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://dhw4dt4514r1q"]
+
+[ext_resource type="Script" uid="uid://kewa354q3cnn" path="res://slide_generic.gd" id="1_4plty"]
+
+[node name="slide_6" type="CanvasLayer" unique_id=1863599146]
+script = ExtResource("1_4plty")
+
+[node name="Label2" type="Label" parent="." unique_id=1579261263]
+offset_left = 16.0
+offset_top = 464.0
+offset_right = 1218.0
+offset_bottom = 536.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 52
+text = "Utilisation d'assets externes (gratuit) "
+
+[node name="Label3" type="Label" parent="." unique_id=1116292924]
+offset_left = 16.0
+offset_top = 672.0
+offset_right = 771.0
+offset_bottom = 744.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 52
+text = "Objectif volontaire d'imitation"
+
+[node name="Label1" type="Label" parent="." unique_id=1239651752]
+offset_left = 16.0
+offset_top = 288.0
+offset_right = 1001.0
+offset_bottom = 360.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 52
+text = "Principal projet de cet experimentation"
+
+[node name="titre" type="Label" parent="." unique_id=2002500954]
+offset_left = 72.0
+offset_top = 48.0
+offset_right = 911.0
+offset_bottom = 144.0
+rotation = 0.00011995435
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 70
+text = "Generic Platformer 2D"
+metadata/_edit_use_anchors_ = true

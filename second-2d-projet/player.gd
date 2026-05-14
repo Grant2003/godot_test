@@ -193,8 +193,21 @@ func _physics_process(delta):
 
 	if is_dashing and not is_on_floor() and velocity.y > 0:
 		velocity.y *= 0.5
-	move_and_slide() 
+	move_and_slide()
+	_stop_wall_jitter()
 
+
+func _stop_wall_jitter() -> void:
+	if not is_on_wall():
+		return
+
+	var wall_normal := get_wall_normal()
+
+	if Input.is_action_pressed("right") and wall_normal.x < 0:
+		velocity.x = 0
+	elif Input.is_action_pressed("left") and wall_normal.x > 0:
+		velocity.x = 0
+		
 func _get_input_velocity() -> float:
 	var horizontal := 0.0
 

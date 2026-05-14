@@ -1,15 +1,20 @@
 [gd_scene format=3 uid="uid://5sujdamn5k0s"]
 
 [ext_resource type="Script" uid="uid://dxr22ipi5gg0i" path="res://main.gd" id="1_0xm2m"]
-[ext_resource type="PackedScene" uid="uid://dc6sklermm6v2" path="res://pause_menu.tscn" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://dc6sklermm6v2" path="res://ui/pause_menu.tscn" id="3_h2yge"]
 [ext_resource type="PackedScene" uid="uid://be88exv1msr4a" path="res://fade.tscn" id="4_1bvp3"]
-[ext_resource type="PackedScene" uid="uid://b0l0nik03qgw6" path="res://death.tscn" id="5_lquwl"]
-[ext_resource type="PackedScene" uid="uid://tsodgyome0gj" path="res://main_menu.tscn" id="6_7mycd"]
+[ext_resource type="PackedScene" uid="uid://b0l0nik03qgw6" path="res://ui/death.tscn" id="5_lquwl"]
+[ext_resource type="PackedScene" uid="uid://tsodgyome0gj" path="res://ui/main_menu.tscn" id="6_7mycd"]
+[ext_resource type="PackedScene" uid="uid://crgsnsvvhijud" path="res://slide_player.tscn" id="6_272bh"]
 
 [node name="Main" type="Node" unique_id=2067843913]
 script = ExtResource("1_0xm2m")
 
+[node name="slide_player" parent="." unique_id=2134671669 instance=ExtResource("6_272bh")]
+visible = false
+
 [node name="pause_menu" parent="." unique_id=364776546 instance=ExtResource("3_h2yge")]
+visible = false
 
 [node name="fade" parent="." unique_id=1627370804 instance=ExtResource("4_1bvp3")]
 
@@ -17,6 +22,8 @@ script = ExtResource("1_0xm2m")
 
 [node name="Main menu" parent="." unique_id=1237688872 instance=ExtResource("6_7mycd")]
 
+[connection signal="load_game" from="pause_menu" to="." method="_on_pause_menu_load_game"]
+[connection signal="quit_game" from="pause_menu" to="." method="_on_pause_menu_quit_game"]
 [connection signal="save_game" from="pause_menu" to="." method="_on_pause_menu_save_game"]
 [connection signal="restart_game" from="death" to="." method="_on_death_restart_game"]
 [connection signal="save_game" from="death" to="." method="_on_death_save_game"]

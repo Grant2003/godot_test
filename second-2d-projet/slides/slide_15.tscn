@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://h5wapcyj0v18"]
+
+[ext_resource type="Script" uid="uid://kewa354q3cnn" path="res://slide_generic.gd" id="1_4gn00"]
+[ext_resource type="Texture2D" uid="uid://cf8qoss855ny6" path="res://assets/slides/bagarre.jpg" id="2_4gn00"]
+
+[node name="slide_5" type="CanvasLayer" unique_id=1863599146]
+script = ExtResource("1_4gn00")
+
+[node name="background2" type="ColorRect" parent="." unique_id=819956501]
+offset_right = 1920.0
+offset_bottom = 1080.0
+
+[node name="titre2" type="Label" parent="." unique_id=1580291742]
+offset_left = 426.0
+offset_top = 54.0
+offset_right = 1923.0
+offset_bottom = 150.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 70
+text = "Comparaison rapide"
+metadata/_edit_use_anchors_ = true
+
+[node name="Label6" type="Label" parent="." unique_id=269712397]
+offset_left = 20.0
+offset_top = 210.0
+offset_right = 1223.0
+offset_bottom = 282.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Comparé à Unreal:"
+
+[node name="Label7" type="Label" parent="." unique_id=373956604]
+offset_left = 21.0
+offset_top = 359.0
+offset_right = 1005.0
+offset_bottom = 431.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Plus accessible
+"
+
+[node name="Label8" type="Label" parent="." unique_id=1906256768]
+offset_left = 19.0
+offset_top = 475.0
+offset_right = 1003.0
+offset_bottom = 622.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Totalement gratuit et modifiable!
+"
+
+[node name="Label9" type="Label" parent="." unique_id=1705317933]
+offset_left = 20.0
+offset_top = 591.0
+offset_right = 1004.0
+offset_bottom = 738.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Moins adapté à de gros projets"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=348515688]
+offset_left = 1025.0
+offset_top = 166.0
+offset_right = 1825.0
+offset_bottom = 966.0
+texture = ExtResource("2_4gn00")
+
+[node name="Label10" type="Label" parent="." unique_id=131864963]
+offset_left = 21.0
+offset_top = 702.0
+offset_right = 1005.0
+offset_bottom = 849.0
+theme_override_colors/font_color = Color(0.011654705, 0.01199665, 0.010446123, 1)
+theme_override_font_sizes/font_size = 52
+text = "Pas de support console natif...
+"
